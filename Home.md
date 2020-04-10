@@ -6,4 +6,4 @@ Welcome to the nju_ai_20 wiki!
 [夏令营面试记录分享](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%A4%8F%E4%BB%A4%E8%90%A5%E9%9D%A2%E8%AF%95%E8%AE%B0%E5%BD%95%E5%88%86%E4%BA%AB)
 
 
-[放弃保研二战教(jing)训(yan)贴]
+[放弃保研二战教(jing)训(yan)贴](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E6%94%BE%E5%BC%83%E4%BF%9D%E7%A0%94%E4%BA%8C%E6%88%98%E6%95%99%E8%AE%AD%E8%B4%B4-by-%E5%86%AC%E5%A4%AA%E5%86%B7)
