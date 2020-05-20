@@ -5,10 +5,13 @@ Welcome to the nju_ai_20 wiki!
 [19年考研Repo](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki)
 
 部分信息可能有用，包括第一年的经验贴，Q&A，19年题目回忆等
-# 面试相关
-[夏令营面试记录分享](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%A4%8F%E4%BB%A4%E8%90%A5%E9%9D%A2%E8%AF%95%E8%AE%B0%E5%BD%95%E5%88%86%E4%BA%AB)
+# 资料相关
+[初复试参考资料](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E5%A4%8D%E8%AF%95%E8%B5%84%E6%96%99%E6%96%B9%E9%9D%A2%E5%8F%AF%E4%BB%A5%E5%8F%82%E8%80%83%E7%9A%84%E5%86%85%E5%AE%B9)
+
 
 # 考研经验帖
+[面试经验分享](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E5%A4%8F%E4%BB%A4%E8%90%A5%E9%9D%A2%E8%AF%95%E8%AE%B0%E5%BD%95%E5%88%86%E4%BA%AB)
+
 [20ai考研教(jing)训(yan)帖 by 冬太冷](https://github.com/nju-kaoyan/nju_ai_20/wiki/%E6%94%BE%E5%BC%83%E4%BF%9D%E7%A0%94%E4%BA%8C%E6%88%98%E6%95%99%E8%AE%AD%E5%B8%96-by-%E5%86%AC%E5%A4%AA%E5%86%B7)
 
 
