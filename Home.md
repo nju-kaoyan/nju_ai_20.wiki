@@ -17,6 +17,8 @@ Welcome to the nju_ai_20 wiki!
 
 [20ai考研经(jiao)验(xun)帖 by yt](https://github.com/nju-kaoyan/nju_ai_20/wiki/20ai%E8%80%83%E7%A0%94%E7%BB%8F(jiao)%E9%AA%8C(xun)%E5%B8%96-by-yt)
 
+[20经验贴 by 鲤鱼王](https://github.com/nju-kaoyan/nju_ai_20/wiki/20%E7%BB%8F%E9%AA%8C%E8%B4%B4-by-%E9%B2%A4%E9%B1%BC%E7%8E%8B)
+
 [20 855非全经验帖 by ....](https://github.com/nju-kaoyan/nju_ai_20/wiki/20-855-%E9%9D%9E%E5%85%A8%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E5%B8%96)
 
 [20 855非全经验贴 by 匿名](https://github.com/nju-kaoyan/nju_ai_20/wiki/2020%E5%9C%A8%E8%81%8C%E4%BA%8C%E6%88%98%E5%B0%8F%E8%B7%A8%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6AI%E9%9D%9E%E5%85%A8%E5%88%9D%E8%AF%95364%E5%88%86-by%E5%8C%BF%E5%90%8D)
