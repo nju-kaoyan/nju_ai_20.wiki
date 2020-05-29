@@ -22,4 +22,5 @@ Welcome to the nju_ai_20 wiki!
 [20 855非全经验帖 by ....](https://github.com/nju-kaoyan/nju_ai_20/wiki/20-855-%E9%9D%9E%E5%85%A8%E5%88%9D%E8%AF%95%E7%BB%8F%E9%AA%8C%E5%B8%96)
 
 [20 855非全经验贴 by 匿名](https://github.com/nju-kaoyan/nju_ai_20/wiki/2020%E5%9C%A8%E8%81%8C%E4%BA%8C%E6%88%98%E5%B0%8F%E8%B7%A8%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6AI%E9%9D%9E%E5%85%A8%E5%88%9D%E8%AF%95364%E5%88%86-by%E5%8C%BF%E5%90%8D)
+
 [20 跨考专业课复习经（jiao）验（xun）贴by小妖兽](https://github.com/nju-kaoyan/nju_ai_20/blob/master/%E8%B7%A8%E8%80%83%E4%B8%93%E4%B8%9A%E8%AF%BE%E5%A4%8D%E4%B9%A0%E7%BB%8F%EF%BC%88jiao%EF%BC%89%E9%AA%8C%EF%BC%88xun%EF%BC%89%E8%B4%B4by%E5%B0%8F%E5%A6%96%E5%85%BD.md)
