@@ -29,4 +29,4 @@ Welcome to the nju_ai_20 wiki!
 
 [复习经验by dreamriver](https://github.com/nju-kaoyan/nju_ai_20/blob/master/%E5%A4%8D%E4%B9%A0%E7%BB%8F%E9%AA%8Cby%20dreamriver.md)
 
-[线上复试问题及回答by小妖兽](https://github.com/nju-kaoyan/nju_ai_20/blob/master/20%E7%BA%A7%E5%A4%8D%E8%AF%95%E7%BB%8F%E9%AA%8Cby%E5%B0%8F%E5%A6%96%E5%85%BD.md)
+[线上复试流程及问题回答by小妖兽](https://github.com/nju-kaoyan/nju_ai_20/blob/master/20%E7%BA%BF%E4%B8%8A%E5%A4%8D%E8%AF%95%E6%B5%81%E7%A8%8B%E5%8F%8A%E9%97%AE%E9%A2%98%E5%9B%9E%E7%AD%94by%E5%B0%8F%E5%A6%96%E5%85%BD.md)
