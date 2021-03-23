@@ -28,3 +28,5 @@ Welcome to the nju_ai_20 wiki!
 [AIMA知识点总结by小妖兽（可自行下载）](https://github.com/nju-kaoyan/nju_ai_20/blob/master/AIMA%E7%9F%A5%E8%AF%86%E7%82%B9%E6%80%BB%E7%BB%93by%E5%B0%8F%E5%A6%96%E5%85%BD%EF%BC%88%E5%8F%AF%E8%87%AA%E8%A1%8C%E4%B8%8B%E8%BD%BD%EF%BC%89.pdf)
 
 [复习经验by dreamriver](https://github.com/nju-kaoyan/nju_ai_20/blob/master/%E5%A4%8D%E4%B9%A0%E7%BB%8F%E9%AA%8Cby%20dreamriver.md)
+
+[线上复试问题及回答by小妖兽](https://github.com/nju-kaoyan/nju_ai_20/blob/master/20%E7%BA%A7%E5%A4%8D%E8%AF%95%E7%BB%8F%E9%AA%8Cby%E5%B0%8F%E5%A6%96%E5%85%BD.md)
